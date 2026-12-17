@@ -30,8 +30,8 @@ If it is not possible to reach the end, return -1.
 ## Program:
 ```java
 /*
-Developed by: Santhosh K
-Register Number:  212223100050
+Developed by: Prithivirajan V
+Register Number:  212223100042
 */
 
 # EX 2B Jump Game using Greedy Algorithm.
@@ -65,8 +65,8 @@ If it is not possible to reach the end, return -1.
 ## Program:
 ```java
 /*
-Developed by: Santhosh K
-Register Number:  212223100050
+Developed by: Prithivirajan V
+Register Number:  212223100042
 */
 import java.util.Scanner;
 
